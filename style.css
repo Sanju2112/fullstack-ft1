@@ -1,0 +1,924 @@
+
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f8f1e7;
+    color: #3e2d25;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8%;
+    background: #fffaf3;
+    border-bottom: 1px solid #eadbca;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: "DM Serif Display", serif;
+    font-size: 27px;
+    color: #b65335;
+}
+
+.logo span {
+    color: #64745b;
+}
+
+nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4d3b32;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #b65335;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e7dccb;
+    color: #64745b;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(55px, 7vw, 88px);
+    line-height: .95;
+    font-weight: 400;
+    color: #3e2d25;
+}
+
+.hero h1 span {
+    color: #b65335;
+}
+
+.hero p {
+    margin-top: 25px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #756258;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.primary {
+    background: #b65335;
+    color: white;
+}
+
+.primary:hover {
+    background: #91432b;
+    transform: translateY(-2px);
+}
+
+.secondary {
+    border: 1px solid #c9b7a5;
+    color: #59463c;
+}
+
+.secondary:hover {
+    background: #eee2d3;
+}
+
+
+/* ================= HERO IMAGE ================= */
+
+.hero-image {
+    width: 430px;
+    height: 510px;
+    border-radius: 210px 210px 15px 15px;
+
+    background:
+        linear-gradient(
+            rgba(60,40,30,.1),
+            rgba(60,40,30,.25)
+        ),
+        url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=80")
+        center / cover;
+
+    position: relative;
+    box-shadow: 20px 20px 0 #dfcdb8;
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 30px;
+    left: -35px;
+    background: #fffaf3;
+    padding: 18px 22px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(70,45,30,.12);
+}
+
+.hero-note strong {
+    display: block;
+    color: #b65335;
+    font-size: 20px;
+}
+
+.hero-note small {
+    color: #766358;
+}
+
+
+/* ================= COMMON SECTION STYLES ================= */
+
+.section-label {
+    color: #b65335;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-family: "DM Serif Display", serif;
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #766358;
+    max-width: 600px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+
+/* ================= DESTINATIONS ================= */
+
+#destinations {
+    background: #efe4d6;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.destination-card {
+    background: #fffaf3;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #e3d4c3;
+    transition: .3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(76,48,30,.12);
+}
+
+.destination-image{
+    height:210px;
+    overflow:hidden;
+}
+
+.destination-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:0.4s ease;
+}
+
+.destination-card:hover .destination-image img{
+    transform:scale(1.08);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #b65335;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.details div {
+    font-size: 11px;
+    color: #77665b;
+}
+
+.details strong {
+    display: block;
+    color: #49382f;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.things {
+    border-top: 1px solid #e8dbcc;
+    padding-top: 15px;
+    margin-bottom: 20px;
+}
+
+.things span {
+    font-size: 11px;
+    background: #e7dfd1;
+    color: #64745b;
+    padding: 5px 8px;
+    border-radius: 5px;
+    margin: 2px;
+    display: inline-block;
+}
+
+.itinerary-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #64745b;
+    color: white;
+    padding: 11px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.itinerary-btn:hover {
+    background: #4d5c46;
+}
+
+
+/* ================= ITINERARY POPUP ================= */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(40, 28, 22, .72);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 500;
+}
+
+.popup:target {
+    display: flex;
+}
+
+.popup-box {
+    background: #fffaf3;
+    width: 600px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 18px;
+    padding: 35px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 25px;
+    text-decoration: none;
+    color: #806e62;
+}
+
+.popup-box h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: #b65335;
+    margin-bottom: 5px;
+}
+
+.popup-subtitle {
+    color: #806e62;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.day {
+    border-left: 3px solid #b65335;
+    padding-left: 20px;
+    margin: 25px 0;
+}
+
+.day h3 {
+    font-size: 18px;
+    color: #64745b;
+    margin-bottom: 10px;
+}
+
+.day p {
+    font-size: 13px;
+    color: #68574d;
+    line-height: 1.8;
+}
+
+
+
+/* ================= SCRAPBOOK BUDGET ================= */
+
+#budget{
+    background:#efe5d7;
+}
+
+.budget-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.scrapbook{
+
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(12,1fr);
+    gap:28px;
+
+}
+
+
+/* -------- Polaroid -------- */
+
+.polaroid{
+
+    grid-column:1/5;
+
+    background:white;
+    padding:18px;
+
+    transform:rotate(-5deg);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+}
+
+.polaroid:hover{
+    transform:rotate(-3deg) translateY(-8px);
+}
+
+.polaroid img{
+
+    width:100%;
+    height:300px;
+    object-fit:cover;
+
+}
+
+.polaroid p{
+
+    text-align:center;
+    margin-top:18px;
+
+    font-family:"DM Serif Display",serif;
+    font-size:22px;
+
+}
+
+
+/* -------- Ticket -------- */
+
+.ticket{
+
+    grid-column:5/9;
+
+    background:#fef6ea;
+
+    border:2px dashed #c98a5a;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    position:relative;
+
+}
+
+.ticket::before,
+.ticket::after{
+
+    content:"";
+
+    width:30px;
+    height:30px;
+
+    border-radius:50%;
+
+    background:#efe5d7;
+
+    position:absolute;
+
+    top:50%;
+    transform:translateY(-50%);
+
+}
+
+.ticket::before{
+    left:-16px;
+}
+
+.ticket::after{
+    right:-16px;
+}
+
+.ticket-tag{
+
+    display:inline-block;
+
+    background:#c96543;
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:30px;
+
+    font-size:11px;
+
+    letter-spacing:1px;
+
+}
+
+.ticket h3{
+
+    margin:22px 0;
+
+    font-family:"DM Serif Display",serif;
+
+    font-size:34px;
+
+}
+
+.ticket-row{
+
+    display:flex;
+    justify-content:space-between;
+
+    margin:16px 0;
+
+    padding-bottom:10px;
+
+    border-bottom:1px dashed #d9b696;
+
+}
+
+
+/* -------- Receipt -------- */
+
+.receipt{
+
+    grid-column:9/13;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    position:relative;
+
+}
+
+.receipt::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-14px;
+    left:0;
+
+    width:100%;
+    height:16px;
+
+    background:
+    radial-gradient(circle at 10px 0,#fff 10px,transparent 11px)
+    repeat-x;
+
+    background-size:20px 16px;
+
+}
+
+.receipt h3{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-family:"DM Serif Display",serif;
+
+    font-size:34px;
+
+}
+
+.receipt-item{
+
+    display:flex;
+    justify-content:space-between;
+
+    margin:16px 0;
+
+}
+
+.total{
+
+    border-top:2px dashed #ccc;
+
+    padding-top:18px;
+
+    margin-top:22px;
+
+    font-size:18px;
+
+}
+
+
+/* -------- Passport Stamp -------- */
+
+.passport-stamp{
+
+    grid-column:2/6;
+
+    background:#dfe8d9;
+
+    border-radius:16px;
+
+    padding:35px;
+
+    text-align:center;
+
+}
+
+.stamp-circle{
+
+    width:120px;
+    height:120px;
+
+    margin:auto;
+
+    border:4px dashed #6d7b5d;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:14px;
+    font-weight:700;
+
+    color:#566349;
+
+}
+
+.passport-stamp h4{
+
+    margin:22px 0 10px;
+
+    color:#566349;
+
+}
+
+
+/* -------- Sticky Note -------- */
+
+.sticky-note{
+
+    grid-column:7/12;
+
+    background:#ffe9a9;
+
+    padding:30px;
+
+    transform:rotate(2deg);
+
+    box-shadow:10px 12px 25px rgba(0,0,0,.1);
+
+}
+
+.sticky-note h4{
+
+    margin-bottom:18px;
+
+    font-family:"DM Serif Display",serif;
+
+    font-size:28px;
+
+}
+
+.sticky-note ul{
+
+    list-style:none;
+
+    line-height:2;
+
+}
+
+
+/* -------- Responsive -------- */
+
+@media(max-width:900px){
+
+.scrapbook{
+grid-template-columns:1fr;
+}
+
+.polaroid,
+.ticket,
+.receipt,
+.passport-stamp,
+.sticky-note{
+
+grid-column:auto;
+
+transform:none;
+
+}
+
+}
+
+
+/* ================= TRAVEL TIPS ================= */
+
+.tips-section {
+    background: #e6d9c9;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tip {
+    background: #fffaf3;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.tip-number {
+    font-family: "DM Serif Display", serif;
+    color: #b65335;
+    font-size: 35px;
+}
+
+.tip h3 {
+    font-size: 16px;
+    margin: 12px 0 8px;
+}
+
+.tip p {
+    color: #766358;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ================= GALLERY ================= */
+
+.gallery {
+    display: grid;
+    grid-template-columns: .8fr .8fr .8fr;
+    grid-template-rows: 220px 220px;
+    gap: 15px;
+}
+
+.gallery-item{
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.gallery-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.gallery-item:hover img{
+    transform: scale(1.08);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #3e2d25;
+    color: #f8f1e7;
+    padding: 60px 8% 25px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.footer-brand {
+    max-width: 350px;
+}
+
+.footer-brand h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    color: #c9b9aa;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer-links h4 {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    display: block;
+    color: #c9b9aa;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    color: #a99585;
+    font-size: 11px;
+    padding-top: 25px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+
+    .destination-grid,
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .budget-section {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        width: 350px;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    nav {
+        padding: 0 5%;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    section {
+        padding: 65px 5%;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-image {
+        width: 280px;
+        height: 380px;
+    }
+
+    .destination-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 180px 180px 180px;
+    }
+
+    .gallery-item:first-child {
+        grid-row: span 1;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+}
